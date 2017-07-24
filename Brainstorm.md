@@ -70,6 +70,10 @@ Segment Ideas:
     * Cons: basically, it’s a diaper
 * “That’s not _MY_ dick” fake dick prosthetic with passthrough pee-hole
 * IR light diffracting “stealth sheath”
+* Silver Linings - Potential benefits
+    * Screen for genital diseases?
+    * Improve morale - Give you a thumbs up if "it's a good size"
+    * What are the implications of giving robots and AI access to images of your junk?
 
 ***
 
