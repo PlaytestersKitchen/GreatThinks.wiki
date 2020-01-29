@@ -12,6 +12,10 @@ Potential slogans
 * “You don’t know how good an idea is until you hear how bad it is.”
 
 Potential unique ideas/running gags
+* Usually solving for problems a theoretical reoccurring antagonist is causing. "Bad Chad" or some dumb name like that.
+   * Bad Chad is trying to get my ATM info
+   * Bad Chad is drunk driving at me
+   * Bad Chad is letting his dog poop in my lawn  
 * Unique Explicit content warning - At the start of every episode, we use a vulgar clip from that same episode as a warning for explicit content
    * “This is a podcast for adults so please turn your device off now unless you want to head us talk about…<inserts vulgar snippet from this same podcast> ‘Dick cameras spying on your balls and dick!’” 
 
