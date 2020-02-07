@@ -133,22 +133,26 @@ Segment Ideas:
 * Cool ledger website so you can drill down into each cent
     * See exactly what products were bought with your money and who they helped
     * See which portions of government land you “technically” own
+
 ***
 
-**Problem**: If you could pick how you wanted to die, what would you pick?
+**Problem**: You don't want to live anymore but you don't want to kill yourself?
 
 **Solutions**:
 * A service options
     * A chip is embedded into your brain stem that can instantly and painlessly kill you
     * There is a 3rd party that objectively and discreetly observes and evaluates the quality of your life
     * You can set a percentage threshold such that if your quality of life falls below that, the system is activated (based on the measure of the observers). A random number of days is picked after which, your device will activate and you will be killed instantly and painlessly
-    * Kosher Lightswitch
+* Kosher Lightswitch for suicide
+* Stabbed by a hobo; Pay a hobo to stab you
 * Gladiator Death Match
     * Fight increasingly stronger opponents while raising money for charity
     * Mouse, 0k -> Cat, 5k -> Dog 0k
     * When you die it’s an automatic mill donated to a charity of your choosing
 
 ***
+
+**Problem**: Be able to use body wash, but as a man
 
 **Problem**: Elon Musk’s hyped up forecasts for the future aren’t happening fast enough
 
